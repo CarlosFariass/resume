@@ -2,10 +2,10 @@ import { Linkedin, Github, Instagram } from 'lucide-react'
 
 export default function Socials() {
   return (
-    <section className="mb-8 ml-6 pb-6 pt-5">
+    <section className="mb-8 pb-6 pt-5">
       <div className="flex justify-between border-b border-[#4A5568] pb-2.5 mb-4 uppercase">
         <span className="font-bold">Social </span>
-        <span>09</span>
+        <span>10</span>
       </div>        
       <div className="flex gap-4">
         <a 

@@ -27,5 +27,5 @@ export default function About({ className = '' }) {
         </p>
       </section>
     </div>
-  );
+  )
 }

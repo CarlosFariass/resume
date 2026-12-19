@@ -13,5 +13,5 @@ export default function Contacts() {
         <li>{t('phone')}</li>
       </ul>
     </section>
-  );
+  )
 }

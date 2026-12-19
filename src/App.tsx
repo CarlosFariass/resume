@@ -13,6 +13,7 @@ import BackgroundImage from './assets/textures.jpg'
 import Download from './components/Download'
 import Hire from './components/Hire'
 import LanguageSwitcher from './components/LanguageSwitcher'
+import Portfolio from './components/Portfolio'
 
 function App() {
   const { t } = useTranslation()
@@ -44,6 +45,7 @@ function App() {
   return (
     <>
       <div className="flex justify-end items-center gap-4 px-6 py-4">
+        <span>Book a call</span>
         <LanguageSwitcher />
         <Download />
       </div>
@@ -73,9 +75,10 @@ function App() {
           <div className="md:w-2/3 order-2 md:order-none">
             <About className="hidden md:block" /> 
             <Experience />
-            <Socials />
           </div>
         </div>
+        {/* <Portfolio /> */}
+        <Socials />
         <Hire />
       </div>
       <Analytics />

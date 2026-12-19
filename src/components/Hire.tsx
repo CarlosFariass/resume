@@ -25,6 +25,6 @@ export default function Hire() {
           {t('hireMeBtn')}
         </a>
       </div>
-    );
+    )
   }
   
